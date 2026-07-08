@@ -1,0 +1,29 @@
+# Node dependencies
+**/node_modules/
+**/dist/
+frontend/.env
+frontend/.env.local
+
+# Python environment & temp
+**/venv/
+**/__pycache__/
+**/*.pyc
+AI/temp_uploads/
+AI/.env
+
+# Java Maven build outputs
+**/target/
+**/.mvn/
+**/HELP.md
+**/backend/.env
+
+# IDE settings & OS files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+Thumbs.db
+ehthumbs.db
+Desktop.ini
